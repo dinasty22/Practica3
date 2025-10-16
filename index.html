@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Listado de 102 Etiquetas HTML</title>
+    <style>
+
+        body {
+            color: rgb(1, 1, 1);
+        }
+
+        h1 {
+            color: rgb(0, 0, 0);
+            
+        }
+
+        table {
+            width: 75%;
+            border-collapse: collapse;
+        }
+
+        th, td {            
+            border: 1px solid rgb(0, 0, 0);
+        }
+
+        code {
+            color: #000000;
+        }
+    </style>
+</head>
+<body>
+    <h1>Listado de 102 Etiquetas HTML</h1>
+
+    <table>
+    <tr>
+        <th>Nº</th>
+        <th>Etiqueta</th>
+        <th>Descripción</th>
+        <th>Ejemplo</th>
+        <th>Elemento adicional</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>&lt;!DOCTYPE&gt;</td>
+        <td>Define el tipo de documento y la versión de HTML.</td>
+        <td><code>&lt;!DOCTYPE html&gt;</code></td>
+        <td>Indica HTML5</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>&lt;html&gt;</td>
+        <td>Raíz del documento HTML.</td>
+        <td><code>&lt;html lang="es"&gt;&lt;/html&gt;</code></td>
+        <td>Contiene todo el contenido</td>
+    </tr>
+        <tr>
+        <td>3</td>
+        <td>&lt;head&gt;</td>
+        <td>Contiene metadatos y enlaces a recursos externos.</td>
+        <td><code>&lt;head&gt;&lt;/head&gt;</code></td>
+        <td>Incluye &lt;title&gt;, &lt;meta&gt;, &lt;link&gt;</td>
+    </tr>
+        <tr>
+        <td>4</td>
+        <td>&lt;title&gt;</td>
+        <td>Define el título del documento que aparece en la pestaña del navegador.</td>
+        <td><code>&lt;title&gt;Mi página&lt;/title&gt;</code></td>
+        <td>Dentro de &lt;head&gt;</td>
+    </tr>
+        <tr>
+        <td>5</td>
+        <td>&lt;meta&gt;</td>
+        <td>Proporciona metadatos como descripción, autor o codificación.</td>
+        <td><code>&lt;meta charset="UTF-8"&gt;</code></td>
+        <td>Autocerrado</td>
+    </tr>
+        <tr>
+        <td>6</td>
+        <td>&lt;link&gt;</td>
+        <td>Vincula archivos externos, como CSS.</td>
+        <td><code>&lt;link rel="stylesheet" href="estilos.css"&gt;</code></td>
+        <td>Autocerrado</td>
+    </tr>
+        <tr>
+        <td>7</td>
+        <td>&lt;style&gt;</td>
+        <td>Contiene reglas CSS internas.</td>
+        <td><code>&lt;style&gt;p {color:red;} &lt;/style&gt;</code></td>
+        <td>Dentro de &lt;head&gt;</td>
+    </tr>
+        <tr>
+        <td>8</td>
+        <td>&lt;body&gt;</td>
+        <td>Contiene el contenido visible de la página.</td>
+        <td><code>&lt;body&gt;&lt;/body&gt;</code></td>
+        <td>Raíz del contenido visual</td>
+    </tr>
+        <tr>
+        <td>9</td>
+        <td>&lt;h1&gt; - &lt;h6&gt;</td>
+        <td>Define encabezados de distintos niveles.</td>
+        <td><code>&lt;h1&gt;Título principal&lt;/h1&gt;</code></td>
+        <td>Seis niveles</td>
+    </tr>
+        <tr>
+        <td>10</td>
+        <td>&lt;p&gt;</td>
+        <td>Define un párrafo de texto.</td>
+        <td><code>&lt;p&gt;Texto de ejemplo.&lt;/p&gt;</code></td>
+        <td>Separación de párrafos</td>
+    </tr>
+        <tr>
+        <td>11</td>
+        <td>&lt;br&gt;</td>
+        <td>Salto de línea dentro de un párrafo.</td>
+        <td><code>Primera línea&lt;br&gt;Segunda línea</code></td>
+        <td>Autocerrado</td>
+    </tr>
+        <tr>
+        <td>12</td>
+        <td>&lt;hr&gt;</td>
+        <td>Línea horizontal para separar secciones.</td>
+        <td><code>&lt;hr&gt;</code></td>
+        <td>Autocerrado</td>
+    </tr>
+        <tr>
+        <td>13</td>
+        <td>&lt;a&gt;</td>
+        <td>Define un enlace a otra página o recurso.</td>
+        <td><code>&lt;a href="https://example.com"&gt;Ir&lt;/a&gt;</code></td>
+        <td>Puede abrir en nueva pestaña con target="_blank"</td>
+    </tr>
+        <tr>
+        <td>14</td>
+        <td>&lt;img&gt;</td>
+        <td>Inserta una imagen en la página.</td>
+        <td><code>&lt;img src="imagen.jpg" alt="Descripción"&gt;</code></td>
+        <td>Autocerrado, requiere atributo alt</td>
+    </tr>
+        <tr>
+        <td>15</td>
+        <td>&lt;ul&gt;</td>
+        <td>Lista desordenada de elementos.</td>
+        <td><code>&lt;ul&gt;&lt;li>Item&lt;/li&gt;&lt;/ul&gt;</code></td>
+        <td>Contiene &lt;li&gt;</td>
+    </tr>
+        <tr>
+        <td>16</td>
+        <td>&lt;ol&gt;</td>
+        <td>Lista ordenada de elementos.</td>
+        <td><code>&lt;ol&gt;&lt;li>Item&lt;/li&gt;&lt;/ol&gt;</code></td>
+        <td>Contiene &lt;li&gt;</td>
+    </tr>
+        <tr>
+        <td>17</td>
+        <td>&lt;li&gt;</td>
+        <td>Elemento de lista dentro de &lt;ul&gt; o &lt;ol&gt;.</td>
+        <td><code>&lt;li>Elemento de lista&lt;/li&gt;</code></td>
+        <td>Siempre dentro de una lista</td>
+    </tr>
+        <tr>
+        <td>18</td>
+        <td>&lt;div&gt;</td>
+        <td>Contenedor genérico para secciones de la página.</td>
+        <td><code>&lt;div&gt;Contenido&lt;/div&gt;</code></td>
+        <td>Usado con CSS para maquetación</td>
+    </tr>
+        <tr>
+        <td>19</td>
+        <td>&lt;span&gt;</td>
+        <td>Contenedor en línea para aplicar estilos a texto.</td>
+        <td><code>&lt;span style="color:red"&gt;Rojo&lt;/span&gt;</code></td>
+        <td>No crea salto de línea</td>
+    </tr>
+        <tr>
+        <td>20</td>
+        <td>&lt;strong&gt;</td>
+        <td>Resalta texto con importancia, generalmente en negrita.</td>
+        <td><code>&lt;strong&gt;Importante&lt;/strong&gt;</code></td>
+        <td>Semántico</td>
+    </tr>
+        <tr>
+        <td>21</td>
+        <td>&lt;em&gt;</td>
+        <td>Texto enfatizado, generalmente en cursiva.</td>
+        <td><code>&lt;em&gt;Énfasis&lt;/em&gt;</code></td>
+        <td>Semántico</td>
+    </tr>
+        <tr>
+        <td>22</td>
+        <td>&lt;table&gt;</td>
+        <td>Define una tabla de datos.</td>
+        <td><code>&lt;table&gt;&lt;/table&gt;</code></td>
+        <td>Contiene &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;</td>
+    </tr>
+        <tr>
+        <td>23</td>
+        <td>&lt;tr&gt;</td>
+        <td>Fila de una tabla.</td>
+        <td><code>&lt;tr&gt;&lt;td>Celda&lt;/td&gt;&lt;/tr&gt;</code></td>
+        <td>Dentro de &lt;table&gt;</td>
+    </tr>
+        <tr>
+        <td>24</td>
+        <td>&lt;td&gt;</td>
+        <td>Celda de datos de una tabla.</td>
+        <td><code>&lt;td&gt;Dato&lt;/td&gt;</code></td>
+        <td>Dentro de &lt;tr&gt;</td>
+    </tr>
+        <tr>
+        <td>25</td>
+        <td>&lt;th&gt;</td>
+        <td>Celda de encabezado de una tabla.</td>
+        <td><code>&lt;th&gt;Encabezado&lt;/th&gt;</code></td>
+        <td>Dentro de &lt;tr&gt;</td>
+    </tr>
+        <tr>
+        <td>26</td>
+        <td>&lt;form&gt;</td>
+        <td>Define un formulario para capturar datos del usuario.</td>
+        <td><code>&lt;form action="enviar.php" method="post"&gt;&lt;/form&gt;</code></td>
+        <td>Contiene campos como input, textarea, button</td>
+    </tr>
+        <tr>
+        <td>27</td>
+        <td>&lt;input&gt;</td>
+        <td>Campo de entrada de datos dentro de un formulario.</td>
+        <td><code>&lt;input type="text" name="nombre"&gt;</code></td>
+        <td>Autocerrado, varios tipos: text, password, radio, checkbox, submit</td>
+    </tr>
+        <tr>
+        <td>28</td>
+        <td>&lt;textarea&gt;</td>
+        <td>Área de texto para múltiples líneas dentro de un formulario.</td>
+        <td><code>&lt;textarea name="mensaje"&gt;&lt;/textarea&gt;</code></td>
+        <td>Usado para comentarios o mensajes largos</td>
+    </tr>
+        <tr>
+        <td>29</td>
+        <td>&lt;button&gt;</td>
+        <td>Botón para enviar o ejecutar acciones.</td>
+        <td><code>&lt;button type="submit"&gt;Enviar&lt;/button&gt;</code></td>
+        <td>Dentro de formularios</td>
+    </tr>
+        <tr>
+        <td>30</td>
+        <td>&lt;select&gt;</td>
+        <td>Lista desplegable de opciones.</td>
+        <td><code>&lt;select name="opciones"&gt;&lt;option&gt;1&lt;/option&gt;&lt;/select&gt;</code></td>
+        <td>Contiene &lt;option&gt;</td>
+    </tr>
+        <tr>
+        <td>31</td>
+        <td>&lt;option&gt;</td>
+        <td>Define una opción dentro de &lt;select&gt;.</td>
+        <td><code>&lt;option value="1"&gt;Opción 1&lt;/option&gt;</code></td>
+        <td>Dentro de &lt;select&gt;</td>
+    </tr>
+        <tr>
+        <td>32</td>
+        <td>&lt;label&gt;</td>
+        <td>Etiqueta de texto que describe un campo de formulario.</td>
+        <td><code>&lt;label for="nombre"&gt;Nombre&lt;/label&gt;</code></td>
+        <td>Usa atributo for para relacionarse con un input</td>
+    </tr>
+        <tr>
+        <td>33</td>
+        <td>&lt;fieldset&gt;</td>
+        <td>Agrupa campos relacionados dentro de un formulario.</td>
+        <td><code>&lt;fieldset&gt;&lt;legend&gt;Datos&lt;/legend&gt;&lt;/fieldset&gt;</code></td>
+        <td>Contiene input, textarea, select</td>
+    </tr>
+        <tr>
+        <td>34</td>
+        <td>&lt;legend&gt;</td>
+        <td>Título para un grupo de campos en &lt;fieldset&gt;.</td>
+        <td><code>&lt;legend&gt;Información Personal&lt;/legend&gt;</code></td>
+        <td>Dentro de &lt;fieldset&gt;</td>
+    </tr>
+        <tr>
+        <td>35</td>
+        <td>&lt;iframe&gt;</td>
+        <td>Inserta un documento HTML dentro de otro.</td>
+        <td><code>&lt;iframe src="pagina.html"&gt;&lt;/iframe&gt;</code></td>
+        <td>Permite mostrar otras páginas o contenido externo</td>
+    </tr>
+        <tr>
+        <td>36</td>
+        <td>&lt;embed&gt;</td>
+        <td>Inserta contenido multimedia como audio, video o aplicaciones.</td>
+        <td><code>&lt;embed src="video.mp4"&gt;</code></td>
+        <td>Autocerrado</td>
+    </tr>
+        <tr>
+        <td>37</td>
+        <td>&lt;audio&gt;</td>
+        <td>Reproduce contenido de audio.</td>
+        <td><code>&lt;audio controls&gt;&lt;source src="audio.mp3" type="audio/mpeg"&gt;&lt;/audio&gt;</code></td>
+        <td>Puede contener múltiples &lt;source&gt;</td>
+    </tr>
+        <tr>
+        <td>38</td>
+        <td>&lt;video&gt;</td>
+        <td>Reproduce contenido de video.</td>
+        <td><code>&lt;video width="320" height="240" controls&gt;&lt;source src="video.mp4" type="video/mp4"&gt;&lt;/video&gt;</code></td>
+        <td>Puede contener múltiples &lt;source&gt;</td>
+    </tr>
+        <tr>
+        <td>39</td>
+        <td>&lt;source&gt;</td>
+        <td>Define archivos de audio o video para reproducir.</td>
+        <td><code>&lt;source src="video.mp4" type="video/mp4"&gt;</code></td>
+        <td>Dentro de &lt;audio&gt; o &lt;video&gt;</td>
+    </tr>
+        <tr>
+        <td>40</td>
+        <td>&lt;canvas&gt;</td>
+        <td>Área para dibujar gráficos mediante JavaScript.</td>
+        <td><code>&lt;canvas id="miCanvas" width="200" height="100"&gt;&lt;/canvas&gt;</code></td>
+        <td>Se manipula con JS</td>
+    </tr>
+        <tr>
+        <td>41</td>
+        <td>&lt;script&gt;</td>
+        <td>Incluye o enlaza código JavaScript.</td>
+        <td><code>&lt;script src="script.js"&gt;&lt;/script&gt;</code></td>
+        <td>Se puede colocar en &lt;head&gt; o al final de &lt;body&gt;</td>
+    </tr>
+        <tr>
+        <td>42</td>
+        <td>&lt;noscript&gt;</td>
+        <td>Contenido que se muestra si JavaScript está deshabilitado.</td>
+        <td><code>&lt;noscript&gt;Activa JS para ver esta página.&lt;/noscript&gt;</code></td>
+        <td>Dentro de &lt;body&gt;</td>
+    </tr>
+        <tr>
+        <td>43</td>
+        <td>&lt;meta name="viewport"&gt;</td>
+        <td>Controla cómo se visualiza la página en dispositivos móviles.</td>
+        <td><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code></td>
+        <td>Dentro de &lt;head&gt;</td>
+    </tr>
+        <tr>
+        <td>44</td>
+        <td>&lt;abbr&gt;</td>
+        <td>Abreviatura de texto con explicación opcional.</td>
+        <td><code>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</code></td>
+        <td>Al pasar el cursor, muestra el título</td>
+    </tr>
+        <tr>
+        <td>45</td>
+        <td>&lt;cite&gt;</td>
+        <td>Referencia a título de obra.</td>
+        <td><code>&lt;cite&gt;Don Quijote&lt;/cite&gt;</code></td>
+        <td>Semántico</td>
+    </tr>
+        <tr>
+        <td>46</td>
+        <td>&lt;code&gt;</td>
+        <td>Texto que representa código de programación.</td>
+        <td><code>&lt;code&gt;console.log("Hola")&lt;/code&gt;</code></td>
+        <td>Monoespaciado</td>
+    </tr>
+        <tr>
+        <td>47</td>
+        <td>&lt;pre&gt;</td>
+        <td>Texto preformateado que conserva espacios y saltos de línea.</td>
+        <td><code>&lt;pre&gt;Texto con espacios&lt;/pre&gt;</code></td>
+        <td>Ideal para mostrar código</td>
+    </tr>
+        <tr>
+        <td>48</td>
+        <td>&lt;blockquote&gt;</td>
+        <td>Cita larga de texto de otra fuente.</td>
+        <td><code>&lt;blockquote&gt;Cita textual&lt;/blockquote&gt;</code></td>
+        <td>Generalmente con sangría</td>
+    </tr>
+        <tr>
+        <td>49</td>
+        <td>&lt;q&gt;</td>
+        <td>Cita corta dentro de un párrafo.</td>
+        <td><code>&lt;p&gt;Ella dijo &lt;q&gt;Hola&lt;/q&gt;&lt;/p&gt;</code></td>
+        <td>Se suelen mostrar comillas automáticas</td>
+    </tr>
+        <tr>
+        <td>50</td>
+        <td>&lt;mark&gt;</td>
+        <td>Resalta texto con fondo amarillo.</td>
+        <td><code>&lt;mark&gt;Importante&lt;/mark&gt;</code></td>
+        <td>Visualmente destacado</td>
+    </tr>
+        <tr>
+        <td>51</td>
+        <td>&lt;del&gt;</td>
+        <td>Texto que ha sido eliminado o tachado.</td>
+        <td><code>&lt;del&gt;Texto eliminado&lt;/del&gt;</code></td>
+        <td>Se muestra tachado</td>
+    </tr>
+        <tr>
+        <td>52</td>
+        <td>&lt;ins&gt;</td>
+        <td>Texto insertado o añadido.</td>
+        <td><code>&lt;ins&gt;Texto añadido&lt;/ins&gt;</code></td>
+        <td>Subrayado por defecto</td>
+    </tr>
+        <tr>
+        <td>53</td>
+        <td>&lt;b&gt;</td>
+        <td>Texto en negrita sin implicar énfasis especial.</td>
+        <td><code>&lt;b&gt;Negrita&lt;/b&gt;</code></td>
+        <td>Visual</td>
+    </tr>
+        <tr>
+        <td>54</td>
+        <td>&lt;i&gt;</td>
+        <td>Texto en cursiva sin implicar énfasis especial.</td>
+        <td><code>&lt;i&gt;Cursiva&lt;/i&gt;</code></td>
+        <td>Visual</td>
+    </tr>
+        <tr>
+        <td>55</td>
+        <td>&lt;u&gt;</td>
+        <td>Texto subrayado.</td>
+        <td><code>&lt;u&gt;Subrayado&lt;/u&gt;</code></td>
+        <td>Visual</td>
+    </tr>
+        <tr>
+        <td>56</td>
+        <td>&lt;strong&gt;</td>
+        <td>Texto con fuerte énfasis, semánticamente importante.</td>
+        <td><code>&lt;strong&gt;Importante&lt;/strong&gt;</code></td>
+        <td>Negrita semántica</td>
+    </tr>
+        <tr>
+        <td>57</td>
+        <td>&lt;em&gt;</td>
+        <td>Texto enfatizado, generalmente en cursiva.</td>
+        <td><code>&lt;em&gt;Énfasis&lt;/em&gt;</code></td>
+        <td>Semántico</td>
+    </tr>
+        <tr>
+        <td>58</td>
+        <td>&lt;small&gt;</td>
+        <td>Texto más pequeño que el normal.</td>
+        <td><code>&lt;small&gt;Texto pequeño&lt;/small&gt;</code></td>
+        <td>Visual</td>
+    </tr>
+        <tr>
+        <td>59</td>
+        <td>&lt;sub&gt;</td>
+        <td>Texto subíndice.</td>
+        <td><code>&lt;sub&gt;H₂O&lt;/sub&gt;</code></td>
+        <td>Visual y matemático/químico</td>
+    </tr>
+        <tr>
+        <td>60</td>
+        <td>&lt;sup&gt;</td>
+        <td>Texto superíndice.</td>
+        <td><code>&lt;sup&gt;10&lt;/sup&gt;</code></td>
+        <td>Visual y matemático/químico</td>
+    </tr>
+        <tr>
+        <td>61</td>
+        <td>&lt;time&gt;</td>
+        <td>Representa fecha y hora.</td>
+        <td><code>&lt;time datetime="2025-09-15"&gt;15 de Septiembre 2025&lt;/time&gt;</code></td>
+        <td>Máquina-legible y humano-legible</td>
+    </tr>
+        <tr>
+        <td>62</td>
+        <td>&lt;progress&gt;</td>
+        <td>Barra de progreso para tareas.</td>
+        <td><code>&lt;progress value="50" max="100"&gt;&lt;/progress&gt;</code></td>
+        <td>Visual</td>
+    </tr>
+        <tr>
+        <td>63</td>
+        <td>&lt;meter&gt;</td>
+        <td>Indica un valor dentro de un rango conocido.</td>
+        <td><code>&lt;meter value="0.6" min="0" max="1"&gt;&lt;/meter&gt;</code></td>
+        <td>Visual</td>
+    </tr>
+        <tr>
+        <td>64</td>
+        <td>&lt;details&gt;</td>
+        <td>Sección desplegable que el usuario puede expandir o colapsar.</td>
+        <td><code>&lt;details&gt;&lt;summary&gt;Ver más&lt;/summary&gt;Contenido oculto&lt;/details&gt;</code></td>
+        <td>Contiene &lt;summary&gt;</td>
+    </tr>
+        <tr>
+        <td>65</td>
+        <td>&lt;summary&gt;</td>
+        <td>Resumen visible de una sección &lt;details&gt;.</td>
+        <td><code>&lt;summary&gt;Título&lt;/summary&gt;</code></td>
+        <td>Dentro de &lt;details&gt;</td>
+    </tr>
+        <tr>
+        <td>66</td>
+        <td>&lt;dialog&gt;</td>
+        <td>Cuadro de diálogo modal o no modal.</td>
+        <td><code>&lt;dialog open&gt;Hola&lt;/dialog&gt;</code></td>
+        <td>Se puede controlar con JS</td>
+    </tr>
+        <tr>
+        <td>67</td>
+        <td>&lt;menu&gt;</td>
+        <td>Menú de opciones, a veces contextual.</td>
+        <td><code>&lt;menu&gt;&lt;li&gt;Opción&lt;/li&gt;&lt;/menu&gt;</code></td>
+        <td>Puede ser interactivo</td>
+    </tr>
+        <tr>
+        <td>68</td>
+        <td>&lt;menuitem&gt;</td>
+        <td>Elemento de menú (en desuso, reemplazado por li a veces).</td>
+        <td><code>&lt;menuitem label="Cortar"&gt;&lt;/menuitem&gt;</code></td>
+        <td>Dentro de &lt;menu&gt;</td>
+    </tr>
+        <tr>
+        <td>69</td>
+        <td>&lt;template&gt;</td>
+        <td>Define contenido que no se renderiza directamente.</td>
+        <td><code>&lt;template&gt;&lt;p&gt;Contenido&lt;/p&gt;&lt;/template&gt;</code></td>
+        <td>Se usa con JS para clonar</td>
+    </tr>
+        <tr>
+        <td>70</td>
+        <td>&lt;slot&gt;</td>
+        <td>Placeholder dentro de Web Components.</td>
+        <td><code>&lt;slot name="miSlot"&gt;&lt;/slot&gt;</code></td>
+        <td>Se usa dentro de &lt;template&gt; o Shadow DOM</td>
+    </tr>
+        <tr>
+        <td>71</td>
+        <td>&lt;picture&gt;</td>
+        <td>Contenedor de múltiples imágenes para responsive.</td>
+        <td><code>&lt;picture&gt;&lt;source media="(min-width:800px)" srcset="grande.jpg"&gt;&lt;img src="peque.jpg"&gt;&lt;/picture&gt;</code></td>
+        <td>Contiene &lt;source&gt; y &lt;img&gt;</td>
+    </tr>
+        <tr>
+        <td>72</td>
+        <td>&lt;track&gt;</td>
+        <td>Subtítulos o pistas de texto para &lt;video&gt;.</td>
+        <td><code>&lt;video controls&gt;&lt;source src="video.mp4"&gt;&lt;track src="sub.vtt" kind="subtitles" srclang="es"&gt;&lt;/video&gt;</code></td>
+        <td>Dentro de &lt;video&gt;</td>
+    </tr>
+        <tr>
+        <td>73</td>
+        <td>&lt;base&gt;</td>
+        <td>Define URL base para enlaces relativos.</td>
+        <td><code>&lt;base href="https://example.com/"&gt;</code></td>
+        <td>Autocerrado, dentro de &lt;head&gt;</td>
+    </tr>
+        <tr>
+        <td>74</td>
+        <td>&lt;link&gt;</td>
+        <td>Enlaza recursos externos como CSS o iconos.</td>
+        <td><code>&lt;link rel="stylesheet" href="estilos.css"&gt;</code></td>
+        <td>Autocerrado</td>
+    </tr>
+        <tr>
+        <td>75</td>
+        <td>&lt;style&gt;</td>
+        <td>Define estilos CSS internos.</td>
+        <td><code>&lt;style&gt;body {color:red;}&lt;/style&gt;</code></td>
+        <td>Dentro de &lt;head&gt; o &lt;body&gt;</td>
+    </tr>
+        <tr>
+        <td>76</td>
+        <td>&lt;meta&gt;</td>
+        <td>Proporciona metadatos sobre el documento.</td>
+        <td><code>&lt;meta charset="UTF-8"&gt;</code></td>
+        <td>Autocerrado, dentro de &lt;head&gt;</td>
+    </tr>
+    <tr>
+        <td>77</td>
+        <td>&lt;noscript&gt;</td>
+        <td>Contenido que se muestra si JavaScript está deshabilitado.</td>
+        <td><code>&lt;noscript&gt;Activa JS para ver este contenido&lt;/noscript&gt;</code></td>
+        <td>Dentro de &lt;body&gt;</td>
+    </tr>
+        <tr>
+        <td>78</td>
+        <td>&lt;iframe&gt;</td>
+        <td>Inserta otro documento HTML dentro de la página.</td>
+        <td><code>&lt;iframe src="pagina.html"&gt;&lt;/iframe&gt;</code></td>
+        <td>Puede tener ancho y alto</td>
+    </tr>
+        <tr>
+        <td>79</td>
+        <td>&lt;object&gt;</td>
+        <td>Inserta contenido externo, como multimedia o applets.</td>
+        <td><code>&lt;object data="archivo.swf"&gt;&lt;/object&gt;</code></td>
+        <td>Alternativa a &lt;embed&gt;</td>
+    </tr>
+    <tr>
+        <td>80</td>
+        <td>&lt;embed&gt;</td>
+        <td>Inserta contenido externo, como PDF, Flash o multimedia.</td>
+        <td><code>&lt;embed src="archivo.pdf"&gt;</code></td>
+        <td>Autocerrado</td>
+    </tr>
+        <tr>
+        <td>81</td>
+        <td>&lt;canvas&gt;</td>
+        <td>Área para gráficos dinámicos con JavaScript.</td>
+        <td><code>&lt;canvas id="miCanvas"&gt;&lt;/canvas&gt;</code></td>
+        <td>Se usa con JS</td>
+    </tr>
+        <tr>
+        <td>82</td>
+        <td>&lt;svg&gt;</td>
+        <td>Define gráficos vectoriales escalables.</td>
+        <td><code>&lt;svg width="100" height="100"&gt;&lt;circle cx="50" cy="50" r="40" /&gt;&lt;/svg&gt;</code></td>
+        <td>Se puede combinar con &lt;path&gt; y &lt;rect&gt;</td>
+    </tr>
+        <tr>
+        <td>83</td>
+        <td>&lt;path&gt;</td>
+        <td>Define un camino dentro de un SVG.</td>
+        <td><code>&lt;path d="M10 10 H 90 V 90 H 10 Z" /&gt;</code></td>
+        <td>Dentro de &lt;svg&gt;</td>
+    </tr>
+        <tr>
+        <td>84</td>
+        <td>&lt;rect&gt;</td>
+        <td>Dibuja un rectángulo en SVG.</td>
+        <td><code>&lt;rect x="10" y="10" width="50" height="50" /&gt;</code></td>
+        <td>Dentro de &lt;svg&gt;</td>
+    </tr>
+        <tr>
+        <td>85</td>
+        <td>&lt;circle&gt;</td>
+        <td>Dibuja un círculo en SVG.</td>
+        <td><code>&lt;circle cx="50" cy="50" r="40" /&gt;</code></td>
+        <td>Dentro de &lt;svg&gt;</td>
+    </tr>
+        <tr>
+        <td>86</td>
+        <td>&lt;ellipse&gt;</td>
+        <td>Dibuja una elipse en SVG.</td>
+        <td><code>&lt;ellipse cx="50" cy="50" rx="30" ry="20" /&gt;</code></td>
+        <td>Dentro de &lt;svg&gt;</td>
+    </tr>
+        <tr>
+        <td>87</td>
+        <td>&lt;line&gt;</td>
+        <td>Dibuja una línea en SVG.</td>
+        <td><code>&lt;line x1="0" y1="0" x2="100" y2="100" /&gt;</code></td>
+        <td>Dentro de &lt;svg&gt;</td>
+    </tr>
+        <tr>
+        <td>88</td>
+        <td>&lt;polyline&gt;</td>
+        <td>Dibuja una línea poligonal en SVG.</td>
+        <td><code>&lt;polyline points="0,0 50,50 100,0" /&gt;</code></td>
+        <td>Dentro de &lt;svg&gt;</td>
+    </tr>
+        <tr>
+        <td>89</td>
+        <td>&lt;polygon&gt;</td>
+        <td>Dibuja un polígono cerrado en SVG.</td>
+        <td><code>&lt;polygon points="50,0 100,100 0,100" /&gt;</code></td>
+        <td>Dentro de &lt;svg&gt;</td>
+    </tr>
+        <tr>
+        <td>90</td>
+        <td>&lt;video&gt;</td>
+        <td>Reproduce contenido de video.</td>
+        <td><code>&lt;video controls&gt;&lt;source src="video.mp4"&gt;&lt;/video&gt;</code></td>
+        <td>Puede contener &lt;source&gt; y &lt;track&gt;</td>
+    </tr>
+        <tr>
+        <td>91</td>
+        <td>&lt;audio&gt;</td>
+        <td>Reproduce contenido de audio.</td>
+        <td><code>&lt;audio controls&gt;&lt;source src="audio.mp3"&gt;&lt;/audio&gt;</code></td>
+        <td>Puede contener &lt;source&gt;</td>
+    </tr>
+        <tr>
+        <td>92</td>
+        <td>&lt;source&gt;</td>
+        <td>Define un archivo multimedia para &lt;audio&gt; o &lt;video&gt;.</td>
+        <td><code>&lt;source src="audio.ogg" type="audio/ogg"&gt;</code></td>
+        <td>Dentro de &lt;audio&gt; o &lt;video&gt;</td>
+    </tr>
+        <tr>
+        <td>93</td>
+        <td>&lt;map&gt;</td>
+        <td>Define un mapa de imagen para enlaces clicables.</td>
+        <td><code>&lt;map name="mapa"&gt;&lt;area shape="rect" coords="0,0,100,100" href="#"&gt;&lt;/map&gt;</code></td>
+        <td>Se usa con &lt;img usemap&gt;</td>
+    </tr>
+        <tr>
+        <td>94</td>
+        <td>&lt;area&gt;</td>
+        <td>Define un área dentro de un mapa de imagen.</td>
+        <td><code>&lt;area shape="circle" coords="50,50,40" href="#"&gt;</code></td>
+        <td>Dentro de &lt;map&gt;</td>
+    </tr>
+        <tr>
+        <td>95</td>
+        <td>&lt;fieldset&gt;</td>
+        <td>Agrupa controles dentro de un formulario.</td>
+        <td><code>&lt;fieldset&gt;&lt;legend&gt;Datos&lt;/legend&gt;&lt;/fieldset&gt;</code></td>
+        <td>Contiene &lt;legend&gt;</td>
+    </tr>
+        <tr>
+        <td>96</td>
+        <td>&lt;legend&gt;</td>
+        <td>Título de un &lt;fieldset&gt;.</td>
+        <td><code>&lt;legend&gt;Información personal&lt;/legend&gt;</code></td>
+        <td>Dentro de &lt;fieldset&gt;</td>
+    </tr>
+        <tr>
+        <td>97</td>
+        <td>&lt;form&gt;</td>
+        <td>Formulario para capturar datos de usuario.</td>
+        <td><code>&lt;form action="#" method="post"&gt;&lt;/form&gt;</code></td>
+        <td>Pueden contener inputs, selects, buttons</td>
+    </tr>
+        <tr>
+        <td>98</td>
+        <td>&lt;input&gt;</td>
+        <td>Campo de entrada de datos.</td>
+        <td><code>&lt;input type="text" name="nombre"&gt;</code></td>
+        <td>Autocerrado, dentro de &lt;form&gt;</td>
+    </tr>
+        <tr>
+        <td>99</td>
+        <td>&lt;select&gt;</td>
+        <td>Lista desplegable de opciones.</td>
+        <td><code>&lt;select&gt;&lt;option&gt;Opción 1&lt;/option&gt;&lt;/select&gt;</code></td>
+        <td>Contiene &lt;option&gt;</td>
+    </tr>
+        <tr>
+        <td>100</td>
+        <td>&lt;option&gt;</td>
+        <td>Define cada opción de un &lt;select&gt;.</td>
+        <td><code>&lt;option value="1"&gt;Opción 1&lt;/option&gt;</code></td>
+        <td>Dentro de &lt;select&gt;</td>
+    </tr>
+        <tr>
+        <td>101</td>
+        <td>&lt;textarea&gt;</td>
+        <td>Área de texto multilínea.</td>
+        <td><code>&lt;textarea&gt;Escribe aquí...&lt;/textarea&gt;</code></td>
+        <td>Dentro de &lt;form&gt;</td>
+    </tr>
+        <tr>
+        <td>102</td>
+        <td>&lt;button&gt;</td>
+        <td>Botón clicable dentro de un formulario o página.</td>
+        <td><code>&lt;button type="submit"&gt;Enviar&lt;/button&gt;</code></td>
+        <td>Puede ser submit, reset o button</td>
+    </tr>
+    </table>
+</body>
+</html>
